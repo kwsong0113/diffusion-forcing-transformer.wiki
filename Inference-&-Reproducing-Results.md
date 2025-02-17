@@ -1,6 +1,6 @@
 ## Checkpoints
 ### Using your own checkpoints
-By default, all checkpoints and logs are logged to the cloud automatically. Your training will produce a wandb link which ends with a wandb run id. To load or resume your trained model, simply append `load={the_wandb_run_id}` and `resume={the_wandb_run_id}` to the training / inference command. You can also load a local checkpoint, simply replace the `the_wandb_run_id` with a path to your checkpoint file.
+By default, all checkpoints and logs are logged to the cloud automatically. Your training will produce a wandb link that leads to the logs. The link ends with a wandb run id - to load or resume your trained model, simply append `load={the_wandb_run_id}` or `resume={the_wandb_run_id}` to the training / inference command. You can also load a local checkpoint, simply replace the `the_wandb_run_id` with a path to your checkpoint file. The option `load` will create a fresh wandb run with your checkpoint weights while `resume` will resume the existing wandb log associated with the id.
 
 ### Using our pre-trained checkpoints
 
