@@ -9,4 +9,4 @@
 | [[Logging & Evaluation]] | Logging videos and metrics for experiments.                        |
 | [[History Guidance]]     | Using History Guidance, proposed by the paper.                     |
 | [[Training]]             | Commands for training all models (VAEs, DFoTs, Baselines).         |
-| [[Inference and Reproducing Results]]          | Commands for reproducing the experiment results of the paper.      |
+| [[Inference & Reproducing Results]]          | Commands for reproducing the experiment results of the paper.      |
