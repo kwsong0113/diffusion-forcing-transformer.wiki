@@ -1,4 +1,8 @@
-## Full List of Pretrained Models
+## Checkpoints
+### Using your own checkpoints
+By default, all checkpoints and logs are logged to the cloud automatically. Your training will produce a wandb link which ends with a wandb run id. To load or resume your trained model, simply append `load={the_wandb_run_id}` and `resume={the_wandb_run_id}` to the training / inference command. You can also load a local checkpoint, simply replace the `the_wandb_run_id` with a path to your checkpoint file.
+
+### Using our pre-trained checkpoints
 
 > **Note**: We provide inference weights by default for all models, which only contain the EMA weights. For DFoT models, we also provide full weights, which additionally contain the optimizer states and non-EMA weights—these are useful for fine-tuning or resuming training.
 
